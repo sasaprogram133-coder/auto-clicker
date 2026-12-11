@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Lumina Clicker</string>
+    <string name="service_desc">Lets Lumina Clicker send taps and swipes that you configure, and show the floating control panel.</string>
+</resources>
